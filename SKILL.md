@@ -1,9 +1,11 @@
 ---
 name: parental-leave-planner
-description: Plan Swedish parental leave (föräldraledighet / föräldrapenning) to maximise household money. Finds the best split between parents, days per week and weekend level from both salaries, employer top-up (föräldralön) and months at home. Remembers the family's data and every past calculation, so it continues from saved data. Use when the user asks about planning parental leave in Sweden, föräldrapenning, föräldralön, dubbeldagar, SGI, or wants to revisit or update a previous leave plan.
+description: Plan Swedish parental leave (föräldraledighet / föräldrapenning) to maximise household money. Finds the best split between parents, days per week and weekend level from both salaries, employer top-up (föräldralön) and months at home. Remembers the family's data and every past calculation, so it continues from saved data. Use when the user asks about planning parental leave in Sweden, föräldrapenning, föräldralön, dubbeldagar, SGI, or wants to revisit or update a previous leave plan. Sweden only: do not use for parental leave in other countries.
 ---
 
 # Parental leave planner (Sweden)
+
+**Sweden only.** The rules, amounts and tax model are those of Swedish föräldrapenning (Försäkringskassan) and Swedish income tax. If the family lives or works in another country, or is unsure whether they are covered by Swedish social insurance, say that this planner does not apply to them and do not run it.
 
 All calculation and storage is done by `scripts/plan.js` (Node, no dependencies). Never compute the plan yourself; run the script and present its output.
 

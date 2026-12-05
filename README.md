@@ -2,6 +2,8 @@
 
 Claude Code skill (`/parental-leave-planner`) that finds the parental leave split, paid days per week and weekend level giving a Swedish family the most money (2026 föräldrapenning rules). Remembers the family's data and every past calculation.
 
+> **Sweden only.** It models Swedish föräldrapenning from Försäkringskassan and Swedish income tax. It does not apply to parental leave in any other country, or to families not covered by Swedish social insurance.
+
 | Path | What |
 |---|---|
 | `SKILL.md` | Skill instructions for Claude |
